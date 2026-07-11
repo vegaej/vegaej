@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Eugenio 👋
 
-<!--
-**vegaej/vegaej** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Network and Telecommunications Engineering graduate focused on cybersecurity, network infrastructure, and IT automation[cite: 2].
 
-Here are some ideas to get you started:
+### 🔭 Currently working on
+Studying for my CompTIA Security+ certification and actively seeking entry-level roles in NetSec.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I use
+- **Networking:** Cisco, Juniper, Alcatel-Lucent, Wireshark[cite: 2]
+- **Automation & OS:** Python, Bash, Docker, Linux[cite: 2]
+
+### 📫 How to reach me
+- **LinkedIn:** [eugenio-vega-contreras](https://www.linkedin.com/in/eugenio-vega-contreras-065aa73b3)[cite: 2]
+- **Email:** vegaeugenio2003@gmail.com[cite: 2]
